@@ -71,7 +71,7 @@ These are the ones the code is written to, and the ones the tests lock.
 
 Not claimed: row locks across different requirements, a payment processor, original-instrument refunds, or auth.
 
-## One more day
+## Further Improvements
 
 1. Move the same transaction to Postgres and take `SELECT … FOR UPDATE` on the requirement row, so unrelated requirements stop sharing SQLite's single writer.
 2. Write a materialized balance in that transaction and reconcile it against the derived figures. The derivation stays the source of truth.
